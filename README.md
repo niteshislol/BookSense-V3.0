@@ -108,4 +108,4 @@ cd BookSense-V3.0
 - [ ] **Expanded Dataset**: Integrating real-time pricing and availability from major bookstores.
 
 ---
-*Built with ❤️ for Hackathon 4*
+*Built with ❤️ for Our First Hackathon*
