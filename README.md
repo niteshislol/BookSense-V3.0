@@ -74,7 +74,12 @@ cd BookSense-V3.0
     ```bash
     pip install -r requirements.txt
     ```
-3.  Start the Flask server:
+3.  Put Your GEMINI API Key 
+```
+BookSense-V3.0/frontend/services/geminiService.ts
+```
+
+4. Start the Flask server:
     ```bash
     python app.py
     ```
@@ -108,4 +113,4 @@ cd BookSense-V3.0
 - [ ] **Expanded Dataset**: Integrating real-time pricing and availability from major bookstores.
 
 ---
-*Built with ❤️ for Our First Hackathon*
+*Built with ❤️ for Our Hackathon*
